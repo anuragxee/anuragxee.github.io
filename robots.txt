@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /gimpz/
+
+# Block admin & private pages
+Disallow: /gimpz/admin.html
+Disallow: /gimpz/admin.css
+Disallow: /gimpz/admin.js
+Disallow: /gimpz/order-success.html
+Disallow: /gimpz/cart.html
+Disallow: /gimpz/account.html
+Disallow: /gimpz/track-order.html
+
+Sitemap: https://anuragxee.github.io/gimpz/sitemap.xml
