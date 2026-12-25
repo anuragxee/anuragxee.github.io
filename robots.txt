@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /gimpz/
 
-# Block admin & private pages
 Disallow: /gimpz/admin.html
 Disallow: /gimpz/admin.css
 Disallow: /gimpz/admin.js
